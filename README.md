@@ -1,3 +1,5 @@
+Projet réaliser avec Claude Fable 5 (Dave Office n'a donc pas été fait a la main)
+---
 # DaveOffice
 
 Traitement de texte de bureau (Windows, macOS, Linux) reprenant l'interface de Word. Usage personnel.
