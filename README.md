@@ -6,6 +6,30 @@ Traitement de texte de bureau (Windows, macOS, Linux) reprenant l'interface de W
 
 Stack : Electron · export `.docx` via html-to-docx · import via mammoth · correcteur orthographique français intégré (Chromium).
 
+## Aperçu
+
+![Onglet Accueil de DaveOffice avec un document mis en forme](docs/screenshots/accueil.png)
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/insertion.png" alt="Onglet Insertion avec la grille d'insertion de tableau"></td>
+    <td width="50%"><img src="docs/screenshots/fichier.png" alt="Menu Fichier : nouveau, ouvrir, enregistrer, export PDF"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Insertion de tableaux, images, liens et symboles</sub></td>
+    <td align="center"><sub>Menu Fichier avec documents récents et export PDF</sub></td>
+  </tr>
+</table>
+
+## Ce que fait l'application
+
+* Ouvre et enregistre de vrais fichiers Word (`.docx`), exporte en PDF et imprime
+* Ruban complet : police, paragraphe, styles, tableaux, images, marges, orientation, filigrane
+* Correcteur orthographique français, recherche et remplacement, compteur de mots en direct
+* Annuler et rétablir sur toutes les actions, sauvegarde automatique dans le fichier
+* Installation en une commande sur Windows, macOS et Linux, mises à jour depuis l'application
+* Tests automatisés qui pilotent la vraie interface (`npm test`)
+
 ## Installation Windows (une commande, une seule fois)
 
 **Prérequis** : git, node et npm. S'il vous manque l'un des trois, lancez d'abord cette commande dans PowerShell, puis **fermez et rouvrez PowerShell** :
